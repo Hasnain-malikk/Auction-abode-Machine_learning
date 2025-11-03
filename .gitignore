@@ -1,0 +1,12 @@
+# Ignore saved ML models
+saved_models/
+*.joblib
+*.pkl
+
+# Ignore Python virtual environment
+.venv/
+
+# Ignore logs or cache
+*.log
+__pycache__/
+*.pyc
